@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0f2f2c"><title>Board explorer · PIC18 Board Lab</title><meta name="description" content="Explore the PIC18F4550 development board in 3D and inspect every component and connection."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230f2f2c'/%3E%3Cpath d='M10 20h5l4-9 5 18 4-9h4' stroke='%2375e4be' fill='none' stroke-width='3'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css?v=9"></head><body>
+<header class="topbar">
+ <a class="brand" href="./" aria-label="PIC Lab home"><svg class="brandmark" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6"/><path d="M4 12h4l2.5-5.5L14 17.5 16.5 12H20"/></svg><b>PIC Lab</b></a>
+ <nav class="topnav" aria-label="Pages"><a class="active" href="index.html" aria-current="page">Board explorer</a><a href="simulation.html">Simulator</a></nav>
+</header>
+<div class="workspace">
+<aside class="sidebar" aria-label="Components">
+ <div class="side-head"><h2>Components</h2><span class="count" id="componentCount">179</span></div>
+ <label class="searchbox"><span aria-hidden="true">⌕</span><input id="search" placeholder="Find a component…" aria-label="Find a component by reference or value"></label>
+ <div class="filters" aria-label="Component filters"><button class="active" data-filter="all">All</button><button data-filter="io">I/O</button><button data-filter="ic">ICs</button></div>
+ <div id="componentList" class="component-list" aria-label="Board components"></div>
+</aside>
+<main>
+ <section class="viewer" id="viewer" aria-label="Interactive 3D circuit board">
+  <div class="viewerbar"><div class="view-tools" role="group" aria-label="Board view"><button data-view="perspective" class="active">Perspective</button><button data-view="top">Top</button><button data-view="bottom">Bottom</button><button data-view="front">Front</button></div><div class="viewer-actions"><button id="fitTop" class="tool">Fit board</button><button id="rotate" class="tool" aria-pressed="false" title="Auto-rotate board">↻ Auto-rotate</button><button id="grid" class="tool active" aria-pressed="true">Grid</button><button id="fullscreen" class="tool iconbutton" title="Toggle fullscreen" aria-label="Toggle fullscreen">⛶</button></div></div>
+  <div id="canvasHost"></div>
+  <div id="loading" class="loading"><div class="load-icon" aria-hidden="true"></div><h3>Preparing your board</h3><p id="loadText">Loading the board model…</p><div class="progress"><span id="progressFill"></span></div></div>
+  <div id="hoverLabel" class="hoverlabel" hidden></div>
+  <div class="viewerbottom"><span id="viewStatus">Original board geometry</span><span>Drag to orbit <i>·</i> Scroll to zoom <i>·</i> Click a part to inspect</span></div>
+ </section>
+</main>
+<aside class="inspector" aria-label="Component inspector">
+ <div class="inspectorhead"><h2>Inspector</h2><button id="clearSelection" class="iconbutton" title="Clear selection" aria-label="Clear selection">×</button></div>
+ <div id="inspectorContent"></div>
+</aside>
+</div>
+<div id="toast" role="status" hidden></div><script type="module" src="app.js?v=9"></script></body></html>

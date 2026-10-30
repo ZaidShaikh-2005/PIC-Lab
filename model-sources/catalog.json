@@ -1,0 +1,47 @@
+[
+  {
+    "path": "Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "model-sources/SW_PUSH_6mm.wrl"
+  },
+  {
+    "path": "Package_DIP.3dshapes/DIP-16_W7.62mm.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_DIP.3dshapes/DIP-16_W7.62mm.wrl",
+    "file": "model-sources/DIP-16_W7.62mm.wrl"
+  },
+  {
+    "path": "Package_DIP.3dshapes/DIP-8_W7.62mm.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_DIP.3dshapes/DIP-8_W7.62mm.wrl",
+    "file": "model-sources/DIP-8_W7.62mm.wrl"
+  },
+  {
+    "path": "Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.wrl",
+    "file": "model-sources/TO-220-3_Vertical.wrl"
+  },
+  {
+    "path": "Relay_THT.3dshapes/Relay_SPDT_SANYOU_SRD_Series_Form_C.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Relay_THT.3dshapes/Relay_SPDT_SANYOU_SRD_Series_Form_C.wrl",
+    "file": "model-sources/Relay_SPDT_SANYOU_SRD_Series_Form_C.wrl"
+  },
+  {
+    "path": "Buzzer_Beeper.3dshapes/Buzzer_12x9.5RM7.6.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Buzzer_Beeper.3dshapes/Buzzer_12x9.5RM7.6.wrl",
+    "file": "model-sources/Buzzer_12x9.5RM7.6.wrl"
+  },
+  {
+    "path": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x04_P2.54mm_Vertical.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x04_P2.54mm_Vertical.wrl",
+    "file": "model-sources/PinHeader_2x04_P2.54mm_Vertical.wrl"
+  },
+  {
+    "path": "Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x05_P2.54mm_Vertical.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x05_P2.54mm_Vertical.wrl",
+    "file": "model-sources/PinHeader_2x05_P2.54mm_Vertical.wrl"
+  },
+  {
+    "path": "TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.wrl",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.wrl",
+    "file": "model-sources/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.wrl"
+  }
+]

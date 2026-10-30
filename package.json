@@ -1,0 +1,21 @@
+{
+  "name": "pic18-board-lab",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:explorer && npm run build:simulation",
+    "models:initial": "node scripts/integrate-models.mjs",
+    "models:complete": "node scripts/complete-models.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "examples": "node scripts/build-demo-firmware.mjs",
+    "build:explorer": "esbuild app-source.js --bundle --minify --format=esm --outfile=dist/app.js",
+    "build:simulation": "esbuild topboard-source.js --bundle --minify --format=esm --outfile=dist/simulator/topboard.js"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}

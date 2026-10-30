@@ -1,0 +1,386 @@
+LIST P=18F4550
+#include <p18f4550.inc>
+ORG 0
+    ; 0  MOVLW 0xf
+    DW 0x0e0f
+    ; 2  MOVWF 0xfc1,ACCESS
+    DW 0x6ec1
+    ; 4  MOVLW 0x7
+    DW 0x0e07
+    ; 6  MOVWF 0xfb4,ACCESS
+    DW 0x6eb4
+    ; 8  MOVLW 0x48
+    DW 0x0e48
+    ; 10  MOVWF 0xfd5,ACCESS
+    DW 0x6ed5
+    ; 12  CLRF 0xf95
+    DW 0x6a95
+    ; 14  CLRF 0xf94
+    DW 0x6a94
+    ; 16  CLRF 0xf8b
+    DW 0x6a8b
+    ; 18  CLRF 0xf8b
+    DW 0x6a8b
+    ; 20  MOVLW 0x38
+    DW 0x0e38
+    ; 22  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 24  BSF 0xf8b,2
+    DW 0x848b
+    ; 26  BCF 0xf8b,2
+    DW 0x948b
+    ; 28  CLRF 0xf8b
+    DW 0x6a8b
+    ; 30  MOVLW 0xc
+    DW 0x0e0c
+    ; 32  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 34  BSF 0xf8b,2
+    DW 0x848b
+    ; 36  BCF 0xf8b,2
+    DW 0x948b
+    ; 38  CLRF 0xf8b
+    DW 0x6a8b
+    ; 40  MOVLW 0x6
+    DW 0x0e06
+    ; 42  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 44  BSF 0xf8b,2
+    DW 0x848b
+    ; 46  BCF 0xf8b,2
+    DW 0x948b
+    ; 48  CLRF 0xf8b
+    DW 0x6a8b
+    ; 50  MOVLW 0x1
+    DW 0x0e01
+    ; 52  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 54  BSF 0xf8b,2
+    DW 0x848b
+    ; 56  BCF 0xf8b,2
+    DW 0x948b
+    ; 58  CLRF 0xf8b
+    DW 0x6a8b
+    ; 60  MOVLW 0x80
+    DW 0x0e80
+    ; 62  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 64  BSF 0xf8b,2
+    DW 0x848b
+    ; 66  BCF 0xf8b,2
+    DW 0x948b
+    ; 68  BSF 0xf8b,1
+    DW 0x828b
+    ; 70  MOVLW 0x50
+    DW 0x0e50
+    ; 72  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 74  BSF 0xf8b,2
+    DW 0x848b
+    ; 76  BCF 0xf8b,2
+    DW 0x948b
+    ; 78  BSF 0xf8b,1
+    DW 0x828b
+    ; 80  MOVLW 0x49
+    DW 0x0e49
+    ; 82  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 84  BSF 0xf8b,2
+    DW 0x848b
+    ; 86  BCF 0xf8b,2
+    DW 0x948b
+    ; 88  BSF 0xf8b,1
+    DW 0x828b
+    ; 90  MOVLW 0x43
+    DW 0x0e43
+    ; 92  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 94  BSF 0xf8b,2
+    DW 0x848b
+    ; 96  BCF 0xf8b,2
+    DW 0x948b
+    ; 98  BSF 0xf8b,1
+    DW 0x828b
+    ; 100  MOVLW 0x31
+    DW 0x0e31
+    ; 102  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 104  BSF 0xf8b,2
+    DW 0x848b
+    ; 106  BCF 0xf8b,2
+    DW 0x948b
+    ; 108  BSF 0xf8b,1
+    DW 0x828b
+    ; 110  MOVLW 0x38
+    DW 0x0e38
+    ; 112  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 114  BSF 0xf8b,2
+    DW 0x848b
+    ; 116  BCF 0xf8b,2
+    DW 0x948b
+    ; 118  BSF 0xf8b,1
+    DW 0x828b
+    ; 120  MOVLW 0x20
+    DW 0x0e20
+    ; 122  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 124  BSF 0xf8b,2
+    DW 0x848b
+    ; 126  BCF 0xf8b,2
+    DW 0x948b
+    ; 128  BSF 0xf8b,1
+    DW 0x828b
+    ; 130  MOVLW 0x42
+    DW 0x0e42
+    ; 132  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 134  BSF 0xf8b,2
+    DW 0x848b
+    ; 136  BCF 0xf8b,2
+    DW 0x948b
+    ; 138  BSF 0xf8b,1
+    DW 0x828b
+    ; 140  MOVLW 0x4f
+    DW 0x0e4f
+    ; 142  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 144  BSF 0xf8b,2
+    DW 0x848b
+    ; 146  BCF 0xf8b,2
+    DW 0x948b
+    ; 148  BSF 0xf8b,1
+    DW 0x828b
+    ; 150  MOVLW 0x41
+    DW 0x0e41
+    ; 152  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 154  BSF 0xf8b,2
+    DW 0x848b
+    ; 156  BCF 0xf8b,2
+    DW 0x948b
+    ; 158  BSF 0xf8b,1
+    DW 0x828b
+    ; 160  MOVLW 0x52
+    DW 0x0e52
+    ; 162  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 164  BSF 0xf8b,2
+    DW 0x848b
+    ; 166  BCF 0xf8b,2
+    DW 0x948b
+    ; 168  BSF 0xf8b,1
+    DW 0x828b
+    ; 170  MOVLW 0x44
+    DW 0x0e44
+    ; 172  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 174  BSF 0xf8b,2
+    DW 0x848b
+    ; 176  BCF 0xf8b,2
+    DW 0x948b
+    ; 178  BSF 0xf8b,1
+    DW 0x828b
+    ; 180  MOVLW 0x20
+    DW 0x0e20
+    ; 182  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 184  BSF 0xf8b,2
+    DW 0x848b
+    ; 186  BCF 0xf8b,2
+    DW 0x948b
+    ; 188  BSF 0xf8b,1
+    DW 0x828b
+    ; 190  MOVLW 0x4c
+    DW 0x0e4c
+    ; 192  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 194  BSF 0xf8b,2
+    DW 0x848b
+    ; 196  BCF 0xf8b,2
+    DW 0x948b
+    ; 198  BSF 0xf8b,1
+    DW 0x828b
+    ; 200  MOVLW 0x41
+    DW 0x0e41
+    ; 202  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 204  BSF 0xf8b,2
+    DW 0x848b
+    ; 206  BCF 0xf8b,2
+    DW 0x948b
+    ; 208  BSF 0xf8b,1
+    DW 0x828b
+    ; 210  MOVLW 0x42
+    DW 0x0e42
+    ; 212  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 214  BSF 0xf8b,2
+    DW 0x848b
+    ; 216  BCF 0xf8b,2
+    DW 0x948b
+    ; 218  CLRF 0xf8b
+    DW 0x6a8b
+    ; 220  MOVLW 0xc0
+    DW 0x0ec0
+    ; 222  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 224  BSF 0xf8b,2
+    DW 0x848b
+    ; 226  BCF 0xf8b,2
+    DW 0x948b
+    ; 228  BSF 0xf8b,1
+    DW 0x828b
+    ; 230  MOVLW 0x48
+    DW 0x0e48
+    ; 232  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 234  BSF 0xf8b,2
+    DW 0x848b
+    ; 236  BCF 0xf8b,2
+    DW 0x948b
+    ; 238  BSF 0xf8b,1
+    DW 0x828b
+    ; 240  MOVLW 0x45
+    DW 0x0e45
+    ; 242  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 244  BSF 0xf8b,2
+    DW 0x848b
+    ; 246  BCF 0xf8b,2
+    DW 0x948b
+    ; 248  BSF 0xf8b,1
+    DW 0x828b
+    ; 250  MOVLW 0x58
+    DW 0x0e58
+    ; 252  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 254  BSF 0xf8b,2
+    DW 0x848b
+    ; 256  BCF 0xf8b,2
+    DW 0x948b
+    ; 258  BSF 0xf8b,1
+    DW 0x828b
+    ; 260  MOVLW 0x20
+    DW 0x0e20
+    ; 262  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 264  BSF 0xf8b,2
+    DW 0x848b
+    ; 266  BCF 0xf8b,2
+    DW 0x948b
+    ; 268  BSF 0xf8b,1
+    DW 0x828b
+    ; 270  MOVLW 0x49
+    DW 0x0e49
+    ; 272  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 274  BSF 0xf8b,2
+    DW 0x848b
+    ; 276  BCF 0xf8b,2
+    DW 0x948b
+    ; 278  BSF 0xf8b,1
+    DW 0x828b
+    ; 280  MOVLW 0x53
+    DW 0x0e53
+    ; 282  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 284  BSF 0xf8b,2
+    DW 0x848b
+    ; 286  BCF 0xf8b,2
+    DW 0x948b
+    ; 288  BSF 0xf8b,1
+    DW 0x828b
+    ; 290  MOVLW 0x20
+    DW 0x0e20
+    ; 292  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 294  BSF 0xf8b,2
+    DW 0x848b
+    ; 296  BCF 0xf8b,2
+    DW 0x948b
+    ; 298  BSF 0xf8b,1
+    DW 0x828b
+    ; 300  MOVLW 0x52
+    DW 0x0e52
+    ; 302  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 304  BSF 0xf8b,2
+    DW 0x848b
+    ; 306  BCF 0xf8b,2
+    DW 0x948b
+    ; 308  BSF 0xf8b,1
+    DW 0x828b
+    ; 310  MOVLW 0x55
+    DW 0x0e55
+    ; 312  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 314  BSF 0xf8b,2
+    DW 0x848b
+    ; 316  BCF 0xf8b,2
+    DW 0x948b
+    ; 318  BSF 0xf8b,1
+    DW 0x828b
+    ; 320  MOVLW 0x4e
+    DW 0x0e4e
+    ; 322  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 324  BSF 0xf8b,2
+    DW 0x848b
+    ; 326  BCF 0xf8b,2
+    DW 0x948b
+    ; 328  BSF 0xf8b,1
+    DW 0x828b
+    ; 330  MOVLW 0x4e
+    DW 0x0e4e
+    ; 332  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 334  BSF 0xf8b,2
+    DW 0x848b
+    ; 336  BCF 0xf8b,2
+    DW 0x948b
+    ; 338  BSF 0xf8b,1
+    DW 0x828b
+    ; 340  MOVLW 0x49
+    DW 0x0e49
+    ; 342  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 344  BSF 0xf8b,2
+    DW 0x848b
+    ; 346  BCF 0xf8b,2
+    DW 0x948b
+    ; 348  BSF 0xf8b,1
+    DW 0x828b
+    ; 350  MOVLW 0x4e
+    DW 0x0e4e
+    ; 352  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 354  BSF 0xf8b,2
+    DW 0x848b
+    ; 356  BCF 0xf8b,2
+    DW 0x948b
+    ; 358  BSF 0xf8b,1
+    DW 0x828b
+    ; 360  MOVLW 0x47
+    DW 0x0e47
+    ; 362  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 364  BSF 0xf8b,2
+    DW 0x848b
+    ; 366  BCF 0xf8b,2
+    DW 0x948b
+    ; 368  BSF 0xf8b,1
+    DW 0x828b
+    ; 370  MOVLW 0x21
+    DW 0x0e21
+    ; 372  MOVWF 0xf8c,ACCESS
+    DW 0x6e8c
+    ; 374  BSF 0xf8b,2
+    DW 0x848b
+    ; 376  BCF 0xf8b,2
+    DW 0x948b
+
+done:
+    ; 378  BRA done
+    DW 0xd7ff
+END

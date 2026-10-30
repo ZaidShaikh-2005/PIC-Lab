@@ -1,0 +1,866 @@
+[
+  {
+    "reference": "SW7",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.0722245003350526,
+        "y": -0.001405000013038516,
+        "z": 0.01075000137090683
+      },
+      "max": {
+        "x": -0.06620451736007629,
+        "y": 0.005894991298466921,
+        "z": 0.016749977208673952
+      }
+    }
+  },
+  {
+    "reference": "SW13",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.057224500335052594,
+        "y": -0.001405000013038516,
+        "z": 0.01075000137090683
+      },
+      "max": {
+        "x": -0.05120451736007629,
+        "y": 0.005894991298466921,
+        "z": 0.016749977208673952
+      }
+    }
+  },
+  {
+    "reference": "SW16",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.057224500335052594,
+        "y": -0.001405000013038516,
+        "z": 0.01925000137090683
+      },
+      "max": {
+        "x": -0.05120451736007629,
+        "y": 0.005894991298466921,
+        "z": 0.025249977208673953
+      }
+    }
+  },
+  {
+    "reference": "SW1",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": 0.0930399996649474,
+        "y": -0.001405000013038516,
+        "z": -0.06389999862909318
+      },
+      "max": {
+        "x": 0.0990599826399237,
+        "y": 0.005894991298466921,
+        "z": -0.05790002279132605
+      }
+    }
+  },
+  {
+    "reference": "SW5",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.0722245003350526,
+        "y": -0.001405000013038516,
+        "z": -0.00624999862909317
+      },
+      "max": {
+        "x": -0.06620451736007629,
+        "y": 0.005894991298466921,
+        "z": -0.00025002279132604584
+      }
+    }
+  },
+  {
+    "reference": "SW17",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.06472450033505259,
+        "y": -0.001405000013038516,
+        "z": 0.01925000137090683
+      },
+      "max": {
+        "x": -0.05870451736007629,
+        "y": 0.005894991298466921,
+        "z": 0.025249977208673953
+      }
+    }
+  },
+  {
+    "reference": "SW11",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.057224500335052594,
+        "y": -0.001405000013038516,
+        "z": -0.00624999862909317
+      },
+      "max": {
+        "x": -0.05120451736007629,
+        "y": 0.005894991298466921,
+        "z": -0.00025002279132604584
+      }
+    }
+  },
+  {
+    "reference": "SW8",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.06472450033505259,
+        "y": -0.001405000013038516,
+        "z": -0.00624999862909317
+      },
+      "max": {
+        "x": -0.05870451736007629,
+        "y": 0.005894991298466921,
+        "z": -0.00025002279132604584
+      }
+    }
+  },
+  {
+    "reference": "SW18",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.0722245003350526,
+        "y": -0.001405000013038516,
+        "z": 0.01925000137090683
+      },
+      "max": {
+        "x": -0.06620451736007629,
+        "y": 0.005894991298466921,
+        "z": 0.025249977208673953
+      }
+    }
+  },
+  {
+    "reference": "SW3",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.0797245003350526,
+        "y": -0.001405000013038516,
+        "z": 0.00225000137090683
+      },
+      "max": {
+        "x": -0.0737045173600763,
+        "y": 0.005894991298466921,
+        "z": 0.008249977208673955
+      }
+    }
+  },
+  {
+    "reference": "SW6",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.0722245003350526,
+        "y": -0.001405000013038516,
+        "z": 0.00225000137090683
+      },
+      "max": {
+        "x": -0.06620451736007629,
+        "y": 0.005894991298466921,
+        "z": 0.008249977208673955
+      }
+    }
+  },
+  {
+    "reference": "SW12",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.057224500335052594,
+        "y": -0.001405000013038516,
+        "z": 0.00225000137090683
+      },
+      "max": {
+        "x": -0.05120451736007629,
+        "y": 0.005894991298466921,
+        "z": 0.008249977208673955
+      }
+    }
+  },
+  {
+    "reference": "SW19",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.0797245003350526,
+        "y": -0.001405000013038516,
+        "z": 0.01925000137090683
+      },
+      "max": {
+        "x": -0.0737045173600763,
+        "y": 0.005894991298466921,
+        "z": 0.025249977208673953
+      }
+    }
+  },
+  {
+    "reference": "SW10",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.06472450033505259,
+        "y": -0.001405000013038516,
+        "z": 0.01075000137090683
+      },
+      "max": {
+        "x": -0.05870451736007629,
+        "y": 0.005894991298466921,
+        "z": 0.016749977208673952
+      }
+    }
+  },
+  {
+    "reference": "SW2",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.0797245003350526,
+        "y": -0.001405000013038516,
+        "z": -0.00624999862909317
+      },
+      "max": {
+        "x": -0.0737045173600763,
+        "y": 0.005894991298466921,
+        "z": -0.00025002279132604584
+      }
+    }
+  },
+  {
+    "reference": "SW15",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.039760000335052594,
+        "y": -0.001405000013038516,
+        "z": 0.011600001370906825
+      },
+      "max": {
+        "x": -0.03374001736007629,
+        "y": 0.005894991298466921,
+        "z": 0.01759997720867395
+      }
+    }
+  },
+  {
+    "reference": "SW9",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.06472450033505259,
+        "y": -0.001405000013038516,
+        "z": 0.00225000137090683
+      },
+      "max": {
+        "x": -0.05870451736007629,
+        "y": 0.005894991298466921,
+        "z": 0.008249977208673955
+      }
+    }
+  },
+  {
+    "reference": "SW22",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": 0.0992899996649474,
+        "y": -0.001405000013038516,
+        "z": 0.03969000137090683
+      },
+      "max": {
+        "x": 0.10530998263992371,
+        "y": 0.005894991298466921,
+        "z": 0.04568997720867395
+      }
+    }
+  },
+  {
+    "reference": "SW4",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl",
+    "file": "SW_PUSH_6mm.wrl",
+    "note": "Adapted 6 mm switch housing. Original four leads removed and two illustrative leads placed at the PCB pads; not an exact manufacturer model.",
+    "shiftMillimetres": [
+      -3.15,
+      2.25,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.0797245003350526,
+        "y": -0.001405000013038516,
+        "z": 0.01075000137090683
+      },
+      "max": {
+        "x": -0.0737045173600763,
+        "y": 0.005894991298466921,
+        "z": 0.016749977208673952
+      }
+    }
+  },
+  {
+    "reference": "U5",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_DIP.3dshapes/DIP-16_W7.62mm.wrl",
+    "file": "DIP-16_W7.62mm.wrl",
+    "note": "Generic package model; manufacturer details may differ.",
+    "shiftMillimetres": [
+      -3.81,
+      8.89,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.06746699994310736,
+        "y": -0.0017044602806866168,
+        "z": -0.04374850048482418
+      },
+      "max": {
+        "x": -0.05959300005689262,
+        "y": 0.00527545992217958,
+        "z": -0.024571499515175822
+      }
+    }
+  },
+  {
+    "reference": "IC1",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_DIP.3dshapes/DIP-16_W7.62mm.wrl",
+    "file": "DIP-16_W7.62mm.wrl",
+    "note": "Generic package model; manufacturer details may differ.",
+    "shiftMillimetres": [
+      -3.81,
+      8.89,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.07434680048482417,
+        "y": -0.0017044602806866168,
+        "z": 0.044613000056892615
+      },
+      "max": {
+        "x": -0.05516979951517581,
+        "y": 0.00527545992217958,
+        "z": 0.05248699994310735
+      }
+    }
+  },
+  {
+    "reference": "IC2",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_DIP.3dshapes/DIP-16_W7.62mm.wrl",
+    "file": "DIP-16_W7.62mm.wrl",
+    "note": "Generic package model; manufacturer details may differ.",
+    "shiftMillimetres": [
+      -3.81,
+      8.89,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": 0.07511300005689264,
+        "y": -0.0017044602806866168,
+        "z": -0.010988500484824186
+      },
+      "max": {
+        "x": 0.08298699994310738,
+        "y": 0.00527545992217958,
+        "z": 0.008188500484824175
+      }
+    }
+  },
+  {
+    "reference": "U4",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_DIP.3dshapes/DIP-8_W7.62mm.wrl",
+    "file": "DIP-8_W7.62mm.wrl",
+    "note": "Generic package model; manufacturer details may differ.",
+    "shiftMillimetres": [
+      -3.81,
+      3.81,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": 0.06346450020968916,
+        "y": -0.0017044602806866168,
+        "z": 0.024913000056892627
+      },
+      "max": {
+        "x": 0.07273550025597217,
+        "y": 0.00527545992217958,
+        "z": 0.03278699994310736
+      }
+    }
+  },
+  {
+    "reference": "IC3",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.wrl",
+    "file": "TO-220-3_Vertical.wrl",
+    "note": "Generic package model; manufacturer details may differ.",
+    "shiftMillimetres": [
+      0,
+      0,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": 0.101505001315102,
+        "y": -0.008154993681907655,
+        "z": 0.02600501663811504
+      },
+      "max": {
+        "x": 0.10595998843871059,
+        "y": 0.0203699695032835,
+        "z": 0.03625498316079377
+      }
+    }
+  },
+  {
+    "reference": "K1",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Relay_THT.3dshapes/Relay_SPDT_SANYOU_SRD_Series_Form_C.wrl",
+    "file": "Relay_SPDT_SANYOU_SRD_Series_Form_C.wrl",
+    "note": "SANYOU SRD visual substitute for Songle SRD relay; verify mechanical fit separately.",
+    "shiftMillimetres": [
+      -8.1,
+      0,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.023448739413171993,
+        "y": -0.001806059890165925,
+        "z": 0.035799519573152055
+      },
+      "max": {
+        "x": -0.008051260586827976,
+        "y": 0.017195680373609065,
+        "z": 0.05540069885998963
+      }
+    }
+  },
+  {
+    "reference": "K2",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Relay_THT.3dshapes/Relay_SPDT_SANYOU_SRD_Series_Form_C.wrl",
+    "file": "Relay_SPDT_SANYOU_SRD_Series_Form_C.wrl",
+    "note": "SANYOU SRD visual substitute for Songle SRD relay; verify mechanical fit separately.",
+    "shiftMillimetres": [
+      -8.1,
+      0,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.040598739413172,
+        "y": -0.001806059890165925,
+        "z": 0.035799519573152055
+      },
+      "max": {
+        "x": -0.02520126058682798,
+        "y": 0.017195680373609065,
+        "z": 0.05540069885998963
+      }
+    }
+  },
+  {
+    "reference": "LS1",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Buzzer_Beeper.3dshapes/Buzzer_12x9.5RM7.6.wrl",
+    "file": "Buzzer_12x9.5RM7.6.wrl",
+    "note": "Generic package model; manufacturer details may differ.",
+    "shiftMillimetres": [
+      -3.8,
+      0,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.03909694019183516,
+        "y": -0.0014047399542480707,
+        "z": -0.043839479832351216
+      },
+      "max": {
+        "x": -0.027103059808164832,
+        "y": 0.011125079551041125,
+        "z": -0.031850679813325414
+      }
+    }
+  },
+  {
+    "reference": "J18",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x04_P2.54mm_Vertical.wrl",
+    "file": "PinHeader_2x04_P2.54mm_Vertical.wrl",
+    "note": "Generic package model; manufacturer details may differ.",
+    "shiftMillimetres": [
+      -3.81,
+      -1.27,
+      0
+    ],
+    "rotationDegrees": 90,
+    "bounds": {
+      "min": {
+        "x": 0.09544999996826052,
+        "y": -0.0014047399542480707,
+        "z": 0.05991999998413027
+      },
+      "max": {
+        "x": 0.10561000049740076,
+        "y": 0.010134480157196521,
+        "z": 0.06500000001586975
+      }
+    }
+  },
+  {
+    "reference": "J5",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x05_P2.54mm_Vertical.wrl",
+    "file": "PinHeader_2x05_P2.54mm_Vertical.wrl",
+    "note": "Generic package model; manufacturer details may differ.",
+    "shiftMillimetres": [
+      0,
+      0,
+      0
+    ],
+    "rotationDegrees": 90,
+    "bounds": {
+      "min": {
+        "x": -0.07061000000793485,
+        "y": -0.0014047399542480707,
+        "z": 0.05947750009261071
+      },
+      "max": {
+        "x": -0.05791000004500149,
+        "y": 0.010134480157196521,
+        "z": 0.06455750000793486
+      }
+    }
+  },
+  {
+    "reference": "J7",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x05_P2.54mm_Vertical.wrl",
+    "file": "PinHeader_2x05_P2.54mm_Vertical.wrl",
+    "note": "Generic package model; manufacturer details may differ.",
+    "shiftMillimetres": [
+      0,
+      0,
+      0
+    ],
+    "rotationDegrees": 90,
+    "bounds": {
+      "min": {
+        "x": -0.09753000000793485,
+        "y": -0.0014047399542480707,
+        "z": 0.05947750009261071
+      },
+      "max": {
+        "x": -0.08483000004500149,
+        "y": 0.010134480157196521,
+        "z": 0.06455750000793486
+      }
+    }
+  },
+  {
+    "reference": "J10",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x05_P2.54mm_Vertical.wrl",
+    "file": "PinHeader_2x05_P2.54mm_Vertical.wrl",
+    "note": "Generic package model; manufacturer details may differ.",
+    "shiftMillimetres": [
+      0,
+      0,
+      0
+    ],
+    "rotationDegrees": 90,
+    "bounds": {
+      "min": {
+        "x": -0.10399000000793487,
+        "y": -0.0014047399542480707,
+        "z": 0.03789749999206512
+      },
+      "max": {
+        "x": -0.09891000009261072,
+        "y": 0.010134480157196521,
+        "z": 0.05059749995499848
+      }
+    }
+  },
+  {
+    "reference": "J11",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x05_P2.54mm_Vertical.wrl",
+    "file": "PinHeader_2x05_P2.54mm_Vertical.wrl",
+    "note": "Generic package model; manufacturer details may differ.",
+    "shiftMillimetres": [
+      0,
+      0,
+      0
+    ],
+    "rotationDegrees": 90,
+    "bounds": {
+      "min": {
+        "x": -0.10399000000793487,
+        "y": -0.0014047399542480707,
+        "z": 0.010937499992065128
+      },
+      "max": {
+        "x": -0.09891000009261072,
+        "y": 0.010134480157196521,
+        "z": 0.02363749995499849
+      }
+    }
+  },
+  {
+    "reference": "J1",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.wrl",
+    "file": "TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.wrl",
+    "note": "Phoenix 5.08 mm terminal-block visual substitute for the generic bornier footprint.",
+    "shiftMillimetres": [
+      0,
+      0,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": -0.1081493797533214,
+        "y": -0.001905120248645544,
+        "z": -0.06467999981477857
+      },
+      "max": {
+        "x": -0.0983500599682331,
+        "y": 0.015394820095300674,
+        "z": -0.053780860013738274
+      }
+    }
+  },
+  {
+    "reference": "J15",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.wrl",
+    "file": "TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.wrl",
+    "note": "Phoenix 5.08 mm terminal-block visual substitute for the generic bornier footprint.",
+    "shiftMillimetres": [
+      0,
+      0,
+      0
+    ],
+    "rotationDegrees": 0,
+    "bounds": {
+      "min": {
+        "x": 0.0217755600137383,
+        "y": -0.001905120248645544,
+        "z": 0.0570525202466786
+      },
+      "max": {
+        "x": 0.03267469981477859,
+        "y": 0.015394820095300674,
+        "z": 0.06685184003176689
+      }
+    }
+  },
+  {
+    "reference": "J17",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-packages3D/master/Connector_Dsub.3dshapes/DSUB-9_Female_Horizontal_P2.77x2.84mm_EdgePinOffset9.40mm.wrl",
+    "kind": "adapted",
+    "note": "Adapted KiCad DB9 socket; generic housing aligned to footprint and illustrative leads relocated to PCB pads. Not exact Amphenol CAD."
+  },
+  {
+    "reference": "J4",
+    "source": "https://raw.githubusercontent.com/KiCad/kicad-library/master/modules/packages3d/Connectors.3dshapes/USB_B.wrl",
+    "kind": "adapted",
+    "note": "Adapted KiCad USB-B socket; generic housing with leads relocated to your Lumberg footprint. Manufacturer details may differ."
+  },
+  {
+    "reference": "R6",
+    "source": "assets/remaining-footprints.json",
+    "kind": "procedural",
+    "note": "Footprint-based approximation of the RM-063 trimmer. Pad positions follow the PCB; body height and adjustment details are illustrative."
+  },
+  {
+    "reference": "R38",
+    "source": "assets/remaining-footprints.json",
+    "kind": "procedural",
+    "note": "Footprint-based approximation of the RM-063 trimmer. Pad positions follow the PCB; body height and adjustment details are illustrative."
+  },
+  {
+    "reference": "SW23",
+    "source": "assets/remaining-footprints.json",
+    "kind": "procedural",
+    "note": "Footprint-based SS12F15G5 approximation: 19.5 × 6 mm mounting plate. Actuator and housing heights are illustrative."
+  },
+  {
+    "reference": "U7",
+    "source": "assets/remaining-footprints.json",
+    "kind": "procedural",
+    "note": "Footprint-based ESP-01 approximation: 14.4 × 24.7 mm board and actual eight pad positions. Chip placement, antenna and mounting height are illustrative."
+  },
+  {
+    "reference": "J14",
+    "source": "assets/remaining-footprints.json",
+    "kind": "procedural",
+    "note": "Footprint-based RJ12 approximation: 13.2 × 18 mm outline and actual pad positions. Cavity and height are illustrative."
+  },
+  {
+    "reference": "BT1",
+    "source": "assets/remaining-footprints.json",
+    "kind": "procedural",
+    "note": "Footprint-based 23 mm battery-holder approximation with 20 mm pin spacing. An illustrative CR2032 cell is shown; clip shape and height are approximate."
+  }
+]
